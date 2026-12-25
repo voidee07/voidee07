@@ -43,7 +43,7 @@ I'm open to new opportunities, and always on the hunt for fresh tech problems an
 
 ## stats
 
-<img src="stats.svg" width="100%" alt="Vrinda's GitHub stats: yearly contributions, merged open source pull requests, and languages used across public repos">
+![Total contributions, current streak and longest streak on GitHub](https://streak-stats.demolab.com?user=voidee07&background=1b1030&border=4a2d75&stroke=4a2d75&ring=ff8a3d&fire=ff8a3d&currStreakNum=f4ecff&sideNums=c79bff&currStreakLabel=ff8a3d&sideLabels=c79bff&dates=b9a3da)
 
 <br>
 
