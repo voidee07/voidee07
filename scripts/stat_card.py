@@ -8,7 +8,7 @@ USER = "voidee07"
 LANGS = {"Python": "#ff9d5c", "JavaScript": "#ffd166", "TypeScript": "#c792ff", "C++": "#ff6f91"}
 QUERY = """{user(login:"%s"){contributionsCollection{contributionCalendar{totalContributions
 weeks{contributionDays{contributionCount}}}}
-repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){nodes{languages(first:20){nodes{name}}}}}}""" % USER
+repositories(first:100,privacy:PUBLIC,ownerAffiliations:OWNER,isFork:false){nodes{name languages(first:20){nodes{name}}}}}}""" % USER
 
 
 def gh(*args):
@@ -20,7 +20,7 @@ merged = gh(f"search/issues?q=author:{USER}+is:pr+is:merged+is:public+-user:{USE
 calendar = user["contributionsCollection"]["contributionCalendar"]
 total = calendar["totalContributions"]
 weeks = [sum(d["contributionCount"] for d in w["contributionDays"]) for w in calendar["weeks"]][-52:]
-langs = Counter(l["name"] for r in user["repositories"]["nodes"] for l in r["languages"]["nodes"])
+langs = Counter(l["name"] for r in user["repositories"]["nodes"] if r["name"] != USER for l in r["languages"]["nodes"])
 
 out = []
 peak = max(weeks) or 1

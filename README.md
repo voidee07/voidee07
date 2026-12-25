@@ -4,6 +4,8 @@
 
 I'm a passionate developer from India, excited to explore new dev opportunities and always on the hunt for fresh tech problems and creative solutions.
 
+i build AI agents, web apps, and low-level things in C++.
+
 **ai** &nbsp;Python, LangGraph, FastAPI, RAG
 
 **web** &nbsp;TypeScript, React, Next.js, Node.js
