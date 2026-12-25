@@ -4,7 +4,7 @@
 
 # hey, i'm vrinda
 
-I'm a passionate developer from India, excited to explore new dev opportunities and always on the hunt for fresh tech problems and creative solutions.
+<p align ="left">I'm a passionate developer from India, excited to explore new dev opportunities and always on the hunt for fresh tech problems and creative solutions.</p>
 
 <br>
 
