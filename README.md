@@ -2,7 +2,7 @@
 
 # hey, i'm vrinda
 
-i build AI agents, web apps, and low-level things in C++.
+I'm a passionate developer from India, excited to explore new dev opportunities and always on the hunt for fresh tech problems and creative solutions.
 
 **ai** &nbsp;Python, LangGraph, FastAPI, RAG
 
@@ -19,3 +19,7 @@ i build AI agents, web apps, and low-level things in C++.
 <br clear="both">
 
 <img src="stats.svg" width="100%" alt="Vrinda's GitHub stats: yearly contributions, merged open source pull requests, and languages used across public repos">
+
+### where to find me
+
+[![GitHub](https://img.shields.io/badge/GitHub-voidee07-ff8a3d?style=for-the-badge&logo=github&logoColor=white&labelColor=1b1030)](https://github.com/voidee07)
