@@ -8,7 +8,7 @@ domain:
   - AI agents
   - full-stack web
   - systems in C++
-now:    starting open source
+now:    contributing to open source
 motto:  in the pursuit of it all
 ```
 
