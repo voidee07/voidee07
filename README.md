@@ -4,7 +4,7 @@
 
 I'm a developer from India who loves building AI agents and low-level systems. Lately I've been working on harness and loop engineering: the tools, feedback loops and checks that keep agents reliable.
 
-On the systems side, I've worked on memory management, caches and processes in C++. I'm currently exploring Go and going deeper into systems, and I'm looking to contribute to C++ open source projects.
+On the systems side, I've worked on memory management, caches and processes in C++. I'm currently exploring Go and going deeper into systems.
 
 I'm open to new opportunities, and always on the hunt for fresh tech problems and creative solutions.
 
@@ -18,7 +18,7 @@ I'm open to new opportunities, and always on the hunt for fresh tech problems an
 ![Linux](https://img.shields.io/badge/Linux-2a1a47?style=for-the-badge&logo=linux&logoColor=ffd166)
 ![Docker](https://img.shields.io/badge/Docker-2a1a47?style=for-the-badge&logo=docker&logoColor=4aa8ff)
 ![Git](https://img.shields.io/badge/Git-2a1a47?style=for-the-badge&logo=git&logoColor=ff8a3d)
-![Go (exploring)](https://img.shields.io/badge/Go_%28exploring%29-2a1a47?style=for-the-badge&logo=go&logoColor=5fd0e8)
+
 
 **AI and agents**
 
