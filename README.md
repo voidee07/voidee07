@@ -12,9 +12,9 @@
 
 <table>
 <tr>
-<td align="center" width="33%"><b>AI and agents</b><br><br><img src="https://skillicons.dev/icons?i=py,fastapi" alt="Python, FastAPI"><br><br><sub>LangGraph, RAG, Gemini, Rovo</sub></td>
-<td align="center" width="33%"><b>Full-stack web</b><br><br><img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs" alt="TypeScript, React, Next.js, Node.js"><br><br><sub>WebRTC, Socket.io, Postgres</sub></td>
-<td align="center" width="33%"><b>Systems</b><br><br><img src="https://skillicons.dev/icons?i=cpp,linux" alt="C++, Linux"><br><br><sub>Memory, caches, processes</sub></td>
+<td align="center" width="300"><b>AI and agents</b><br><br><img src="https://skillicons.dev/icons?i=py,fastapi" alt="Python, FastAPI"><br><br><sub>LangGraph, RAG, Gemini, Rovo</sub></td>
+<td align="center" width="300"><b>Full-stack web</b><br><br><img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs" alt="TypeScript, React, Next.js, Node.js"><br><br><sub>WebRTC, Socket.io, Postgres</sub></td>
+<td align="center" width="300"><b>Systems</b><br><br><img src="https://skillicons.dev/icons?i=cpp,linux" alt="C++, Linux"><br><br><sub>Memory, caches, processes</sub></td>
 </tr>
 </table>
 
