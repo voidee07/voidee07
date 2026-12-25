@@ -2,7 +2,7 @@
 
 # hey, i'm vrinda
 
-I'm a developer from India who loves building AI agents and low-level systems. Lately I've been working on harness and loop engineering: the tools, feedback loops and checks that keep agents reliable.
+I'm a developer from India, pursuing my B.tech from IIT Roorkee.I love building AI agents and low-level systems. Lately I've been working on harness and loop engineering: the tools, feedback loops and checks that keep agents reliable.
 
 On the systems side, I've worked on memory management, caches and processes in C++. I'm currently exploring Go and going deeper into systems.
 
