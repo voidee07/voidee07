@@ -20,7 +20,9 @@
 
 ## Open source
 
-I'm starting to contribute to open source, mostly around AI tooling, web apps and developer tools. Know a good first issue? Send it my way.
+- **[ARC](https://github.com/Vinayak-RZ/ARC)**, an electrical engineering workspace: rebuilt [Signals Studio](https://github.com/Vinayak-RZ/ARC/pulls?q=is%3Apr+is%3Amerged+author%3Avoidee07) and helped build its shared studio registry
+
+I'm looking for more projects to contribute to, especially AI tooling, web apps and developer tools.
 
 [![My pull requests](https://img.shields.io/badge/My_pull_requests-8957E5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/search?q=author%3Avoidee07+is%3Apr+-user%3Avoidee07&type=pullrequests)
 [![My repositories](https://img.shields.io/badge/My_repositories-30363D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/voidee07?tab=repositories)
