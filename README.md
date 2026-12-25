@@ -25,3 +25,4 @@ i build AI agents, web apps, and low-level things in C++.
 ### where to find me
 
 [![GitHub](https://img.shields.io/badge/GitHub-voidee07-ff8a3d?style=for-the-badge&logo=github&logoColor=white&labelColor=1b1030)](https://github.com/voidee07)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vrinda_Gupta-a56bff?style=for-the-badge&labelColor=1b1030)](https://www.linkedin.com/in/vrinda-gupta-24270133b/)
